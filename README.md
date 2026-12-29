@@ -2,7 +2,7 @@
 
 A small desktop test tool for inspecting ONVIF alarms on a local network.
 
-For now only tested on Raysharp IPCs annd NVRs.
+For now only tested on Raysharp IPCs and NVRs.
 
 It can act as:
 
