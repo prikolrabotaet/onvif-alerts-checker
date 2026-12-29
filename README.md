@@ -2,6 +2,8 @@
 
 A small desktop test tool for inspecting ONVIF alarms on a local network.
 
+For now only tested on Raysharp IPCs annd NVRs.
+
 It can act as:
 
 - **NVR Emulator** - discovers ONVIF devices, hosts an event receiver, displays parsed notifications and the original XML.
